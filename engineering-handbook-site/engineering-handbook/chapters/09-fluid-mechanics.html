@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>09 · Fluid Mechanics — The Engineering Handbook</title>
+<meta name="description" content="The Engineering Handbook — disciplines, foundations, methods and standards.">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="">
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="../index.html">The Engineering <span>Handbook</span></a>
+    <nav>
+      <a href="../index.html">Contents</a>
+      <a href="../chapters/01-what-engineering-is.html">Start reading</a>
+      <a href="../engineering-handbook.pdf">PDF</a>
+    </nav>
+    <button class="menu-btn" type="button">Contents</button>
+  </div>
+</header>
+<div class="shell">
+<aside class="sidebar">
+<div class="part">Part I · The Discipline</div>
+<a class="ch" href="01-what-engineering-is.html"><span class="n">01</span><span>What Engineering Is</span></a>
+<a class="ch" href="02-the-branches-of-engineering.html"><span class="n">02</span><span>The Branches of Engineering</span></a>
+<a class="ch" href="03-how-engineers-work.html"><span class="n">03</span><span>How Engineers Work</span></a>
+<div class="part">Part II · Foundations</div>
+<a class="ch" href="04-mathematics.html"><span class="n">04</span><span>Mathematics</span></a>
+<a class="ch" href="05-physics.html"><span class="n">05</span><span>Physics</span></a>
+<a class="ch" href="06-materials-science.html"><span class="n">06</span><span>Materials Science</span></a>
+<a class="ch" href="07-mechanics-of-materials.html"><span class="n">07</span><span>Mechanics of Materials</span></a>
+<a class="ch" href="08-thermodynamics-and-energy.html"><span class="n">08</span><span>Thermodynamics & Energy</span></a>
+<a class="ch active" href="09-fluid-mechanics.html"><span class="n">09</span><span>Fluid Mechanics</span></a>
+<a class="ch" href="10-electrical-and-electronic-engineering.html"><span class="n">10</span><span>Electrical & Electronic Engineering</span></a>
+<div class="part">Part III · Practice</div>
+<a class="ch" href="11-civil-and-structural-engineering.html"><span class="n">11</span><span>Civil & Structural Engineering</span></a>
+<a class="ch" href="12-manufacturing-and-industrial-engineering.html"><span class="n">12</span><span>Manufacturing & Industrial Engineering</span></a>
+<a class="ch" href="13-chemical-and-process-engineering.html"><span class="n">13</span><span>Chemical & Process Engineering</span></a>
+<a class="ch" href="14-software-and-systems-engineering.html"><span class="n">14</span><span>Software & Systems Engineering</span></a>
+<a class="ch" href="15-control-systems.html"><span class="n">15</span><span>Control Systems</span></a>
+<a class="ch" href="16-measurement-testing-and-quality.html"><span class="n">16</span><span>Measurement, Testing & Quality</span></a>
+<a class="ch" href="17-safety-ethics-and-standards.html"><span class="n">17</span><span>Safety, Ethics & Standards</span></a>
+<a class="ch" href="18-sustainability-and-design-for-environment.html"><span class="n">18</span><span>Sustainability & Design for Environment</span></a>
+<a class="ch" href="19-engineering-economics-and-projects.html"><span class="n">19</span><span>Engineering Economics & Projects</span></a>
+<a class="ch" href="20-careers-skills-and-licensure.html"><span class="n">20</span><span>Careers, Skills & Licensure</span></a>
+<div class="part">Reference</div>
+<a class="ch" href="21-units-constants-and-glossary.html"><span class="n">21</span><span>Units, Constants & Glossary</span></a>
+</aside>
+<main>
+  <div class="chapter-head">
+    <div class="kicker">Part II · Foundations</div>
+    <h1>Fluid Mechanics</h1>
+    <div class="num">Chapter 09</div>
+  </div>
+  <p class="lead">Fluids — liquids and gases — are the working substance of pumps, pipes, aircraft, engines and the weather. Fluid mechanics describes how they respond to pressure, how they flow, and how they resist.</p>
+
+  <h4>Pressure and hydrostatics</h4>
+  <p>Pressure in a static fluid increases with depth and acts equally in all directions. This single fact explains dams, submarines, hydraulic lifts and the buoyancy of ships.</p>
+  <div class="formula">p = p₀ + ρ g h &nbsp;&nbsp;·&nbsp;&nbsp; F<sub>buoyant</sub> = ρ g V<span class="where">Hydrostatic pressure at depth h; buoyant force equals the weight of displaced fluid</span></div>
+
+  <h4>Continuity and Bernoulli</h4>
+  <p>For an incompressible fluid in a pipe, what flows in must flow out: the product of area and velocity is constant. Where the pipe narrows, the fluid speeds up. Bernoulli's equation adds energy conservation: faster flow means lower pressure.</p>
+  <div class="formula">A₁ v₁ = A₂ v₂ &nbsp;&nbsp;·&nbsp;&nbsp; p + ½ρv² + ρgh = constant<span class="where">Continuity and Bernoulli — the two equations of ideal flow</span></div>
+
+  <h4>Viscosity and losses</h4>
+  <p>Real fluids resist flow. Viscosity is the internal friction; in a pipe it produces a pressure drop that grows with length and the square of velocity. The Reynolds number tells you whether flow is laminar or turbulent.</p>
+  <div class="formula">Re = ρ v D / μ<span class="where">Reynolds number: below ~2000 laminar, above ~4000 turbulent, between is transitional</span></div>
+  <p>For laminar flow in a circular pipe, the Hagen–Poiseuille relation gives the pressure drop; for turbulent flow engineers use the Darcy–Weisbach equation with an empirical friction factor.</p>
+  <div class="formula">Δp = f · (L/D) · ½ρv²<span class="where">Darcy–Weisbach: friction factor f from the Moody chart or Colebrook equation</span></div>
+
+  <div class="callout">
+    <span class="label">Why turbulence matters</span>
+    <p>Turbulent flow mixes far more effectively than laminar flow — good for combustion and heat transfer, bad for pressure loss. Most engineering design is a negotiation with this trade-off.</p>
+  </div>
+  <nav class="pager"><a class="prev" href="08-thermodynamics-and-energy.html"><span class="dir">← Previous</span><span class="ttl">08 · Thermodynamics & Energy</span></a><a class="next" href="10-electrical-and-electronic-engineering.html"><span class="dir">Next →</span><span class="ttl">10 · Electrical & Electronic Engineering</span></a></nav>
+</main>
+</div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

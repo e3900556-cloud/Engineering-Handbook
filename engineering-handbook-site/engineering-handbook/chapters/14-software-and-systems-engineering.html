@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14 · Software & Systems Engineering — The Engineering Handbook</title>
+<meta name="description" content="The Engineering Handbook — disciplines, foundations, methods and standards.">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="">
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="../index.html">The Engineering <span>Handbook</span></a>
+    <nav>
+      <a href="../index.html">Contents</a>
+      <a href="../chapters/01-what-engineering-is.html">Start reading</a>
+      <a href="../engineering-handbook.pdf">PDF</a>
+    </nav>
+    <button class="menu-btn" type="button">Contents</button>
+  </div>
+</header>
+<div class="shell">
+<aside class="sidebar">
+<div class="part">Part I · The Discipline</div>
+<a class="ch" href="01-what-engineering-is.html"><span class="n">01</span><span>What Engineering Is</span></a>
+<a class="ch" href="02-the-branches-of-engineering.html"><span class="n">02</span><span>The Branches of Engineering</span></a>
+<a class="ch" href="03-how-engineers-work.html"><span class="n">03</span><span>How Engineers Work</span></a>
+<div class="part">Part II · Foundations</div>
+<a class="ch" href="04-mathematics.html"><span class="n">04</span><span>Mathematics</span></a>
+<a class="ch" href="05-physics.html"><span class="n">05</span><span>Physics</span></a>
+<a class="ch" href="06-materials-science.html"><span class="n">06</span><span>Materials Science</span></a>
+<a class="ch" href="07-mechanics-of-materials.html"><span class="n">07</span><span>Mechanics of Materials</span></a>
+<a class="ch" href="08-thermodynamics-and-energy.html"><span class="n">08</span><span>Thermodynamics & Energy</span></a>
+<a class="ch" href="09-fluid-mechanics.html"><span class="n">09</span><span>Fluid Mechanics</span></a>
+<a class="ch" href="10-electrical-and-electronic-engineering.html"><span class="n">10</span><span>Electrical & Electronic Engineering</span></a>
+<div class="part">Part III · Practice</div>
+<a class="ch" href="11-civil-and-structural-engineering.html"><span class="n">11</span><span>Civil & Structural Engineering</span></a>
+<a class="ch" href="12-manufacturing-and-industrial-engineering.html"><span class="n">12</span><span>Manufacturing & Industrial Engineering</span></a>
+<a class="ch" href="13-chemical-and-process-engineering.html"><span class="n">13</span><span>Chemical & Process Engineering</span></a>
+<a class="ch active" href="14-software-and-systems-engineering.html"><span class="n">14</span><span>Software & Systems Engineering</span></a>
+<a class="ch" href="15-control-systems.html"><span class="n">15</span><span>Control Systems</span></a>
+<a class="ch" href="16-measurement-testing-and-quality.html"><span class="n">16</span><span>Measurement, Testing & Quality</span></a>
+<a class="ch" href="17-safety-ethics-and-standards.html"><span class="n">17</span><span>Safety, Ethics & Standards</span></a>
+<a class="ch" href="18-sustainability-and-design-for-environment.html"><span class="n">18</span><span>Sustainability & Design for Environment</span></a>
+<a class="ch" href="19-engineering-economics-and-projects.html"><span class="n">19</span><span>Engineering Economics & Projects</span></a>
+<a class="ch" href="20-careers-skills-and-licensure.html"><span class="n">20</span><span>Careers, Skills & Licensure</span></a>
+<div class="part">Reference</div>
+<a class="ch" href="21-units-constants-and-glossary.html"><span class="n">21</span><span>Units, Constants & Glossary</span></a>
+</aside>
+<main>
+  <div class="chapter-head">
+    <div class="kicker">Part III · Practice</div>
+    <h1>Software & Systems Engineering</h1>
+    <div class="num">Chapter 14</div>
+  </div>
+  <p class="lead">Software engineering applies engineering discipline to code: requirements, architecture, testing, version control and maintenance. Systems engineering applies it to the whole — the integration of hardware, software and people into a working system.</p>
+
+  <h4>The software lifecycle</h4>
+  <p>Waterfall proceeds through phases once; agile iterates in short cycles with working software at each step. Neither is universally right: the choice depends on how well the requirements are known and how costly change is.</p>
+  <div class="grid-4" style="margin-top:3mm">
+    <div class="stat"><div class="n">Req</div><div class="l">What the system must do</div></div>
+    <div class="stat"><div class="n">Design</div><div class="l">Structure, interfaces, data</div></div>
+    <div class="stat"><div class="n">Build</div><div class="l">Implementation and review</div></div>
+    <div class="stat"><div class="n">Test</div><div class="l">Verification and validation</div></div>
+  </div>
+
+  <h4>Architecture and quality attributes</h4>
+  <p>Architecture is the set of decisions that are expensive to change later: how components are separated, how they communicate, where state lives. Quality attributes — performance, reliability, security, maintainability, scalability — are the real requirements; functionality is the easy part.</p>
+
+  <h4>Testing</h4>
+  <table>
+    <tr><th>Level</th><th>Scope</th><th>Question</th></tr>
+    <tr><td>Unit</td><td>A function or class</td><td>Does this piece work in isolation?</td></tr>
+    <tr><td>Integration</td><td>Components together</td><td>Do the interfaces hold?</td></tr>
+    <tr><td>System</td><td>The whole product</td><td>Does it meet the specification?</td></tr>
+    <tr><td>Acceptance</td><td>Against user needs</td><td>Does it solve the problem?</td></tr>
+    <tr><td>Regression</td><td>Previously passing tests</td><td>Did the change break something?</td></tr>
+  </table>
+
+  <h4>Systems engineering</h4>
+  <p>Systems engineering manages complexity through decomposition and integration: define the system boundary, allocate requirements to subsystems, define interfaces, and verify at each level. The V-model captures the logic — each design level has a matching test level — and configuration management keeps the many versions of everything consistent.</p>
+
+  <div class="callout">
+    <span class="label">The interface is the risk</span>
+    <p>Most integration failures occur at boundaries nobody owned. Write the interface down, give it an owner, and test it early with a stub.</p>
+  </div>
+  <nav class="pager"><a class="prev" href="13-chemical-and-process-engineering.html"><span class="dir">← Previous</span><span class="ttl">13 · Chemical & Process Engineering</span></a><a class="next" href="15-control-systems.html"><span class="dir">Next →</span><span class="ttl">15 · Control Systems</span></a></nav>
+</main>
+</div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

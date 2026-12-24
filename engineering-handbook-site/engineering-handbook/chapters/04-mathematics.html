@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>04 · Mathematics — The Engineering Handbook</title>
+<meta name="description" content="The Engineering Handbook — disciplines, foundations, methods and standards.">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="">
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="../index.html">The Engineering <span>Handbook</span></a>
+    <nav>
+      <a href="../index.html">Contents</a>
+      <a href="../chapters/01-what-engineering-is.html">Start reading</a>
+      <a href="../engineering-handbook.pdf">PDF</a>
+    </nav>
+    <button class="menu-btn" type="button">Contents</button>
+  </div>
+</header>
+<div class="shell">
+<aside class="sidebar">
+<div class="part">Part I · The Discipline</div>
+<a class="ch" href="01-what-engineering-is.html"><span class="n">01</span><span>What Engineering Is</span></a>
+<a class="ch" href="02-the-branches-of-engineering.html"><span class="n">02</span><span>The Branches of Engineering</span></a>
+<a class="ch" href="03-how-engineers-work.html"><span class="n">03</span><span>How Engineers Work</span></a>
+<div class="part">Part II · Foundations</div>
+<a class="ch active" href="04-mathematics.html"><span class="n">04</span><span>Mathematics</span></a>
+<a class="ch" href="05-physics.html"><span class="n">05</span><span>Physics</span></a>
+<a class="ch" href="06-materials-science.html"><span class="n">06</span><span>Materials Science</span></a>
+<a class="ch" href="07-mechanics-of-materials.html"><span class="n">07</span><span>Mechanics of Materials</span></a>
+<a class="ch" href="08-thermodynamics-and-energy.html"><span class="n">08</span><span>Thermodynamics & Energy</span></a>
+<a class="ch" href="09-fluid-mechanics.html"><span class="n">09</span><span>Fluid Mechanics</span></a>
+<a class="ch" href="10-electrical-and-electronic-engineering.html"><span class="n">10</span><span>Electrical & Electronic Engineering</span></a>
+<div class="part">Part III · Practice</div>
+<a class="ch" href="11-civil-and-structural-engineering.html"><span class="n">11</span><span>Civil & Structural Engineering</span></a>
+<a class="ch" href="12-manufacturing-and-industrial-engineering.html"><span class="n">12</span><span>Manufacturing & Industrial Engineering</span></a>
+<a class="ch" href="13-chemical-and-process-engineering.html"><span class="n">13</span><span>Chemical & Process Engineering</span></a>
+<a class="ch" href="14-software-and-systems-engineering.html"><span class="n">14</span><span>Software & Systems Engineering</span></a>
+<a class="ch" href="15-control-systems.html"><span class="n">15</span><span>Control Systems</span></a>
+<a class="ch" href="16-measurement-testing-and-quality.html"><span class="n">16</span><span>Measurement, Testing & Quality</span></a>
+<a class="ch" href="17-safety-ethics-and-standards.html"><span class="n">17</span><span>Safety, Ethics & Standards</span></a>
+<a class="ch" href="18-sustainability-and-design-for-environment.html"><span class="n">18</span><span>Sustainability & Design for Environment</span></a>
+<a class="ch" href="19-engineering-economics-and-projects.html"><span class="n">19</span><span>Engineering Economics & Projects</span></a>
+<a class="ch" href="20-careers-skills-and-licensure.html"><span class="n">20</span><span>Careers, Skills & Licensure</span></a>
+<div class="part">Reference</div>
+<a class="ch" href="21-units-constants-and-glossary.html"><span class="n">21</span><span>Units, Constants & Glossary</span></a>
+</aside>
+<main>
+  <div class="chapter-head">
+    <div class="kicker">Part II · Foundations</div>
+    <h1>Mathematics</h1>
+    <div class="num">Chapter 04</div>
+  </div>
+  <p class="lead">Mathematics is the language in which engineering claims are made precise. Four bodies of it carry most of the load: calculus for change, linear algebra for systems, differential equations for dynamics, and statistics for uncertainty.</p>
+
+  <h4>Calculus — rates and accumulation</h4>
+  <p>The derivative gives the rate at which one quantity changes with another; the integral accumulates a rate over an interval. Nearly every physical law is a statement about one or the other: velocity is the derivative of position, work is the integral of force over distance, current is the derivative of charge.</p>
+  <div class="formula">d/dt [x(t)] = v(t) &nbsp;&nbsp;·&nbsp;&nbsp; ∫ v(t) dt = x(t) − x(0)<span class="where">Differentiation and integration are inverse operations — the fundamental theorem of calculus</span></div>
+
+  <h4>Linear algebra — systems of many parts</h4>
+  <p>Vectors and matrices describe systems with many coupled variables. A matrix equation <strong>Ax = b</strong> is the compact form of a system of linear equations; eigenvalues describe the natural modes of a structure or the stability of a control loop; matrix methods underpin finite-element analysis, signal processing and machine learning.</p>
+  <div class="formula">A x = b &nbsp;&nbsp;·&nbsp;&nbsp; A v = λ v<span class="where">Linear system and eigenvalue problem — the two workhorses of engineering computation</span></div>
+
+  <h4>Differential equations — how systems evolve</h4>
+  <p>Most engineering models are differential equations: Newton's second law, the heat equation, the wave equation, the Navier–Stokes equations. Few have closed-form solutions, so engineers rely on numerical methods — finite differences, finite elements, Runge–Kutta integration — and must understand their stability and error.</p>
+
+  <h4>Statistics and probability — the honest treatment of uncertainty</h4>
+  <p>Real measurements scatter and real loads vary. Statistics lets the engineer state a result with its uncertainty rather than pretend to a precision that does not exist.</p>
+  <table>
+    <tr><th>Concept</th><th>Meaning</th><th>Engineering use</th></tr>
+    <tr><td>Mean &amp; standard deviation</td><td>Centre and spread of a distribution</td><td>Material properties, tolerances</td></tr>
+    <tr><td>Normal distribution</td><td>Bell curve; ±1σ ≈ 68%, ±2σ ≈ 95%</td><td>Quality control, reliability</td></tr>
+    <tr><td>Confidence interval</td><td>Range likely to contain the true value</td><td>Test reporting</td></tr>
+    <tr><td>Regression</td><td>Fitting a relationship to data</td><td>Calibration, empirical models</td></tr>
+    <tr><td>Hypothesis test</td><td>Is an observed difference real?</td><td>Design comparison, A/B tests</td></tr>
+  </table>
+
+  <div class="callout">
+    <span class="label">Rule of thumb</span>
+    <p>Carry units through every calculation. A dimensional error catches more mistakes than any other single check — and a result with the wrong units is wrong regardless of the arithmetic.</p>
+  </div>
+  <nav class="pager"><a class="prev" href="03-how-engineers-work.html"><span class="dir">← Previous</span><span class="ttl">03 · How Engineers Work</span></a><a class="next" href="05-physics.html"><span class="dir">Next →</span><span class="ttl">05 · Physics</span></a></nav>
+</main>
+</div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>08 · Thermodynamics & Energy — The Engineering Handbook</title>
+<meta name="description" content="The Engineering Handbook — disciplines, foundations, methods and standards.">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="">
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="../index.html">The Engineering <span>Handbook</span></a>
+    <nav>
+      <a href="../index.html">Contents</a>
+      <a href="../chapters/01-what-engineering-is.html">Start reading</a>
+      <a href="../engineering-handbook.pdf">PDF</a>
+    </nav>
+    <button class="menu-btn" type="button">Contents</button>
+  </div>
+</header>
+<div class="shell">
+<aside class="sidebar">
+<div class="part">Part I · The Discipline</div>
+<a class="ch" href="01-what-engineering-is.html"><span class="n">01</span><span>What Engineering Is</span></a>
+<a class="ch" href="02-the-branches-of-engineering.html"><span class="n">02</span><span>The Branches of Engineering</span></a>
+<a class="ch" href="03-how-engineers-work.html"><span class="n">03</span><span>How Engineers Work</span></a>
+<div class="part">Part II · Foundations</div>
+<a class="ch" href="04-mathematics.html"><span class="n">04</span><span>Mathematics</span></a>
+<a class="ch" href="05-physics.html"><span class="n">05</span><span>Physics</span></a>
+<a class="ch" href="06-materials-science.html"><span class="n">06</span><span>Materials Science</span></a>
+<a class="ch" href="07-mechanics-of-materials.html"><span class="n">07</span><span>Mechanics of Materials</span></a>
+<a class="ch active" href="08-thermodynamics-and-energy.html"><span class="n">08</span><span>Thermodynamics & Energy</span></a>
+<a class="ch" href="09-fluid-mechanics.html"><span class="n">09</span><span>Fluid Mechanics</span></a>
+<a class="ch" href="10-electrical-and-electronic-engineering.html"><span class="n">10</span><span>Electrical & Electronic Engineering</span></a>
+<div class="part">Part III · Practice</div>
+<a class="ch" href="11-civil-and-structural-engineering.html"><span class="n">11</span><span>Civil & Structural Engineering</span></a>
+<a class="ch" href="12-manufacturing-and-industrial-engineering.html"><span class="n">12</span><span>Manufacturing & Industrial Engineering</span></a>
+<a class="ch" href="13-chemical-and-process-engineering.html"><span class="n">13</span><span>Chemical & Process Engineering</span></a>
+<a class="ch" href="14-software-and-systems-engineering.html"><span class="n">14</span><span>Software & Systems Engineering</span></a>
+<a class="ch" href="15-control-systems.html"><span class="n">15</span><span>Control Systems</span></a>
+<a class="ch" href="16-measurement-testing-and-quality.html"><span class="n">16</span><span>Measurement, Testing & Quality</span></a>
+<a class="ch" href="17-safety-ethics-and-standards.html"><span class="n">17</span><span>Safety, Ethics & Standards</span></a>
+<a class="ch" href="18-sustainability-and-design-for-environment.html"><span class="n">18</span><span>Sustainability & Design for Environment</span></a>
+<a class="ch" href="19-engineering-economics-and-projects.html"><span class="n">19</span><span>Engineering Economics & Projects</span></a>
+<a class="ch" href="20-careers-skills-and-licensure.html"><span class="n">20</span><span>Careers, Skills & Licensure</span></a>
+<div class="part">Reference</div>
+<a class="ch" href="21-units-constants-and-glossary.html"><span class="n">21</span><span>Units, Constants & Glossary</span></a>
+</aside>
+<main>
+  <div class="chapter-head">
+    <div class="kicker">Part II · Foundations</div>
+    <h1>Thermodynamics & Energy</h1>
+    <div class="num">Chapter 08</div>
+  </div>
+  <p class="lead">Energy is the currency of every engineered system. Thermodynamics sets the exchange rate: how much work can be extracted from heat, and at what unavoidable cost.</p>
+
+  <h4>The laws, in engineering terms</h4>
+  <p>The first law is bookkeeping: energy in equals energy out plus what is stored. The second law is the tax: some energy always degrades to low-grade heat, so no cycle can convert heat to work with perfect efficiency. The Carnot limit states the best possible efficiency between two temperatures.</p>
+  <div class="formula">η<sub>Carnot</sub> = 1 − T<sub>cold</sub> / T<sub>hot</sub><span class="where">Temperatures in kelvin. No heat engine can exceed this; real engines fall well short</span></div>
+
+  <h4>Heat transfer</h4>
+  <table>
+    <tr><th>Mechanism</th><th>How it works</th><th>Governing relation</th></tr>
+    <tr><td>Conduction</td><td>Energy passed through a material by molecular contact</td><td class="num">q = −k A dT/dx</td></tr>
+    <tr><td>Convection</td><td>Energy carried by a moving fluid</td><td class="num">q = h A ΔT</td></tr>
+    <tr><td>Radiation</td><td>Energy emitted as electromagnetic waves</td><td class="num">q = ε σ A T⁴</td></tr>
+  </table>
+
+  <h4>Power cycles and refrigeration</h4>
+  <p>Most electricity is made by a Rankine cycle (steam), a Brayton cycle (gas turbine) or a combined cycle that uses the exhaust of one to drive the other. Refrigerators and heat pumps run the cycle backwards, moving heat from cold to hot at the cost of work. The coefficient of performance measures how much heat is moved per unit of work.</p>
+  <div class="formula">COP<sub>heating</sub> = Q<sub>hot</sub> / W &nbsp;&nbsp;·&nbsp;&nbsp; COP<sub>cooling</sub> = Q<sub>cold</sub> / W<span class="where">Heat pumps can deliver more heat than the work they consume — they move energy, not create it</span></div>
+
+  <h4>Energy systems in practice</h4>
+  <ul>
+    <li><strong>Generation</strong> — thermal, hydro, nuclear, wind, solar; each with its own capacity factor and dispatch characteristics.</li>
+    <li><strong>Storage</strong> — batteries, pumped hydro, thermal stores; the answer to the intermittency of renewables.</li>
+    <li><strong>Efficiency</strong> — insulation, waste-heat recovery, variable-speed drives, and the elimination of losses at every conversion step.</li>
+    <li><strong>Exergy</strong> — the useful portion of energy; a measure that reveals where quality is being destroyed.</li>
+  </ul>
+
+  <div class="callout">
+    <span class="label">The efficiency chain</span>
+    <p>Every conversion multiplies efficiencies. A 40% engine driving a 90% generator through a 95% transmission yields about 34% overall — which is why system-level thinking beats component-level optimisation.</p>
+  </div>
+  <nav class="pager"><a class="prev" href="07-mechanics-of-materials.html"><span class="dir">← Previous</span><span class="ttl">07 · Mechanics of Materials</span></a><a class="next" href="09-fluid-mechanics.html"><span class="dir">Next →</span><span class="ttl">09 · Fluid Mechanics</span></a></nav>
+</main>
+</div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

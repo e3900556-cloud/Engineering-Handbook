@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13 · Chemical & Process Engineering — The Engineering Handbook</title>
+<meta name="description" content="The Engineering Handbook — disciplines, foundations, methods and standards.">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="">
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="../index.html">The Engineering <span>Handbook</span></a>
+    <nav>
+      <a href="../index.html">Contents</a>
+      <a href="../chapters/01-what-engineering-is.html">Start reading</a>
+      <a href="../engineering-handbook.pdf">PDF</a>
+    </nav>
+    <button class="menu-btn" type="button">Contents</button>
+  </div>
+</header>
+<div class="shell">
+<aside class="sidebar">
+<div class="part">Part I · The Discipline</div>
+<a class="ch" href="01-what-engineering-is.html"><span class="n">01</span><span>What Engineering Is</span></a>
+<a class="ch" href="02-the-branches-of-engineering.html"><span class="n">02</span><span>The Branches of Engineering</span></a>
+<a class="ch" href="03-how-engineers-work.html"><span class="n">03</span><span>How Engineers Work</span></a>
+<div class="part">Part II · Foundations</div>
+<a class="ch" href="04-mathematics.html"><span class="n">04</span><span>Mathematics</span></a>
+<a class="ch" href="05-physics.html"><span class="n">05</span><span>Physics</span></a>
+<a class="ch" href="06-materials-science.html"><span class="n">06</span><span>Materials Science</span></a>
+<a class="ch" href="07-mechanics-of-materials.html"><span class="n">07</span><span>Mechanics of Materials</span></a>
+<a class="ch" href="08-thermodynamics-and-energy.html"><span class="n">08</span><span>Thermodynamics & Energy</span></a>
+<a class="ch" href="09-fluid-mechanics.html"><span class="n">09</span><span>Fluid Mechanics</span></a>
+<a class="ch" href="10-electrical-and-electronic-engineering.html"><span class="n">10</span><span>Electrical & Electronic Engineering</span></a>
+<div class="part">Part III · Practice</div>
+<a class="ch" href="11-civil-and-structural-engineering.html"><span class="n">11</span><span>Civil & Structural Engineering</span></a>
+<a class="ch" href="12-manufacturing-and-industrial-engineering.html"><span class="n">12</span><span>Manufacturing & Industrial Engineering</span></a>
+<a class="ch active" href="13-chemical-and-process-engineering.html"><span class="n">13</span><span>Chemical & Process Engineering</span></a>
+<a class="ch" href="14-software-and-systems-engineering.html"><span class="n">14</span><span>Software & Systems Engineering</span></a>
+<a class="ch" href="15-control-systems.html"><span class="n">15</span><span>Control Systems</span></a>
+<a class="ch" href="16-measurement-testing-and-quality.html"><span class="n">16</span><span>Measurement, Testing & Quality</span></a>
+<a class="ch" href="17-safety-ethics-and-standards.html"><span class="n">17</span><span>Safety, Ethics & Standards</span></a>
+<a class="ch" href="18-sustainability-and-design-for-environment.html"><span class="n">18</span><span>Sustainability & Design for Environment</span></a>
+<a class="ch" href="19-engineering-economics-and-projects.html"><span class="n">19</span><span>Engineering Economics & Projects</span></a>
+<a class="ch" href="20-careers-skills-and-licensure.html"><span class="n">20</span><span>Careers, Skills & Licensure</span></a>
+<div class="part">Reference</div>
+<a class="ch" href="21-units-constants-and-glossary.html"><span class="n">21</span><span>Units, Constants & Glossary</span></a>
+</aside>
+<main>
+  <div class="chapter-head">
+    <div class="kicker">Part III · Practice</div>
+    <h1>Chemical & Process Engineering</h1>
+    <div class="num">Chapter 13</div>
+  </div>
+  <p class="lead">Chemical engineering designs the transformation of matter at scale: turning raw materials into fuels, medicines, foods, plastics and clean water. Its tools are balances, transport phenomena and reaction engineering.</p>
+
+  <h4>Mass and energy balances</h4>
+  <p>Everything that enters a process must leave it, or accumulate. The mass balance is the first calculation of any process design; the energy balance follows. Together they determine flows, temperatures and the size of every unit.</p>
+  <div class="formula">Σ m<sub>in</sub> = Σ m<sub>out</sub> + accumulation<span class="where">Mass balance around a control volume; at steady state, accumulation is zero</span></div>
+
+  <h4>Unit operations</h4>
+  <table>
+    <tr><th>Operation</th><th>Purpose</th><th>Driving principle</th></tr>
+    <tr><td>Distillation</td><td>Separate by boiling point</td><td>Vapour–liquid equilibrium</td></tr>
+    <tr><td>Absorption</td><td>Remove a component into a liquid</td><td>Solubility, mass transfer</td></tr>
+    <tr><td>Heat exchange</td><td>Add or remove heat</td><td>Temperature difference</td></tr>
+    <tr><td>Filtration</td><td>Separate solids from fluid</td><td>Pressure, pore size</td></tr>
+    <tr><td>Reaction</td><td>Convert reactants to products</td><td>Kinetics, catalysis</td></tr>
+  </table>
+
+  <h4>Reaction engineering</h4>
+  <p>Reactor design balances reaction rate against residence time. Batch reactors are flexible; continuous stirred-tank reactors (CSTR) give uniform composition; plug-flow reactors give a gradient. Conversion, selectivity and yield are the three numbers that decide whether a process is viable.</p>
+  <div class="formula">Conversion = (reactant consumed) / (reactant fed)<span class="where">Selectivity compares desired product to by-products; yield combines both</span></div>
+
+  <h4>Scale-up and process safety</h4>
+  <p>A reaction that works in a litre may run away in a tonne: heat removal scales with area while heat generation scales with volume. Scale-up is therefore a problem of heat and mixing, not just chemistry. Process safety studies — HAZOP, relief sizing, consequence modelling — are mandatory because chemical plants concentrate energy and toxicity.</p>
+
+  <div class="callout warn">
+    <span class="label">The square–cube law</span>
+    <p>When a vessel is scaled up, its volume grows as the cube of length while its surface area grows as the square. Cooling capacity falls behind heat generation — the classic reason pilot plants succeed and full-scale plants fail.</p>
+  </div>
+  <nav class="pager"><a class="prev" href="12-manufacturing-and-industrial-engineering.html"><span class="dir">← Previous</span><span class="ttl">12 · Manufacturing & Industrial Engineering</span></a><a class="next" href="14-software-and-systems-engineering.html"><span class="dir">Next →</span><span class="ttl">14 · Software & Systems Engineering</span></a></nav>
+</main>
+</div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

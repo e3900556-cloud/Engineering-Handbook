@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16 · Measurement, Testing & Quality — The Engineering Handbook</title>
+<meta name="description" content="The Engineering Handbook — disciplines, foundations, methods and standards.">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="">
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="../index.html">The Engineering <span>Handbook</span></a>
+    <nav>
+      <a href="../index.html">Contents</a>
+      <a href="../chapters/01-what-engineering-is.html">Start reading</a>
+      <a href="../engineering-handbook.pdf">PDF</a>
+    </nav>
+    <button class="menu-btn" type="button">Contents</button>
+  </div>
+</header>
+<div class="shell">
+<aside class="sidebar">
+<div class="part">Part I · The Discipline</div>
+<a class="ch" href="01-what-engineering-is.html"><span class="n">01</span><span>What Engineering Is</span></a>
+<a class="ch" href="02-the-branches-of-engineering.html"><span class="n">02</span><span>The Branches of Engineering</span></a>
+<a class="ch" href="03-how-engineers-work.html"><span class="n">03</span><span>How Engineers Work</span></a>
+<div class="part">Part II · Foundations</div>
+<a class="ch" href="04-mathematics.html"><span class="n">04</span><span>Mathematics</span></a>
+<a class="ch" href="05-physics.html"><span class="n">05</span><span>Physics</span></a>
+<a class="ch" href="06-materials-science.html"><span class="n">06</span><span>Materials Science</span></a>
+<a class="ch" href="07-mechanics-of-materials.html"><span class="n">07</span><span>Mechanics of Materials</span></a>
+<a class="ch" href="08-thermodynamics-and-energy.html"><span class="n">08</span><span>Thermodynamics & Energy</span></a>
+<a class="ch" href="09-fluid-mechanics.html"><span class="n">09</span><span>Fluid Mechanics</span></a>
+<a class="ch" href="10-electrical-and-electronic-engineering.html"><span class="n">10</span><span>Electrical & Electronic Engineering</span></a>
+<div class="part">Part III · Practice</div>
+<a class="ch" href="11-civil-and-structural-engineering.html"><span class="n">11</span><span>Civil & Structural Engineering</span></a>
+<a class="ch" href="12-manufacturing-and-industrial-engineering.html"><span class="n">12</span><span>Manufacturing & Industrial Engineering</span></a>
+<a class="ch" href="13-chemical-and-process-engineering.html"><span class="n">13</span><span>Chemical & Process Engineering</span></a>
+<a class="ch" href="14-software-and-systems-engineering.html"><span class="n">14</span><span>Software & Systems Engineering</span></a>
+<a class="ch" href="15-control-systems.html"><span class="n">15</span><span>Control Systems</span></a>
+<a class="ch active" href="16-measurement-testing-and-quality.html"><span class="n">16</span><span>Measurement, Testing & Quality</span></a>
+<a class="ch" href="17-safety-ethics-and-standards.html"><span class="n">17</span><span>Safety, Ethics & Standards</span></a>
+<a class="ch" href="18-sustainability-and-design-for-environment.html"><span class="n">18</span><span>Sustainability & Design for Environment</span></a>
+<a class="ch" href="19-engineering-economics-and-projects.html"><span class="n">19</span><span>Engineering Economics & Projects</span></a>
+<a class="ch" href="20-careers-skills-and-licensure.html"><span class="n">20</span><span>Careers, Skills & Licensure</span></a>
+<div class="part">Reference</div>
+<a class="ch" href="21-units-constants-and-glossary.html"><span class="n">21</span><span>Units, Constants & Glossary</span></a>
+</aside>
+<main>
+  <div class="chapter-head">
+    <div class="kicker">Part III · Practice</div>
+    <h1>Measurement, Testing & Quality</h1>
+    <div class="num">Chapter 16</div>
+  </div>
+  <p class="lead">You cannot control what you cannot measure, and you cannot claim what you have not tested. Measurement and quality engineering are how engineering keeps its promises.</p>
+
+  <h4>Measurement and uncertainty</h4>
+  <p>Every measurement has an uncertainty. It comes from the instrument's resolution and calibration, from the environment, and from the quantity being measured. A result should be reported as a value with an uncertainty and a confidence level — not as a bare number.</p>
+  <div class="formula">x = x̄ ± U<span class="where">Measured value with expanded uncertainty U, typically at 95% confidence</span></div>
+  <p>Accuracy is closeness to the true value; precision is repeatability. An instrument can be precise and wrong — which is why calibration against a traceable standard is essential.</p>
+
+  <h4>Testing</h4>
+  <ul>
+    <li><strong>Type test</strong> — a representative specimen tested to a standard, often to destruction.</li>
+    <li><strong>Proof test</strong> — a load applied above service level to confirm integrity.</li>
+    <li><strong>Non-destructive testing</strong> — ultrasonic, radiographic, magnetic particle, dye penetrant: finding flaws without damage.</li>
+    <li><strong>Accelerated life test</strong> — compressing years of service into weeks by raising stress or temperature.</li>
+  </ul>
+
+  <h4>Statistical process control</h4>
+  <p>SPC monitors a process with control charts. Variation has two sources: common cause (inherent, stable) and special cause (assignable, a fault). The chart distinguishes them — points outside control limits, or trends and runs — so the engineer acts on real signals, not on noise.</p>
+  <div class="formula">UCL / LCL = x̄ ± 3σ<span class="where">Control limits at three standard deviations; ~99.7% of common-cause variation falls inside</span></div>
+
+  <h4>FMEA and reliability</h4>
+  <p>Failure mode and effects analysis lists what could go wrong, how likely it is, how severe the consequence, and how detectable — then prioritises action by their product. Reliability is the probability of performing a required function for a stated time; it is designed in through redundancy, derating and testing.</p>
+  <div class="formula">RPN = Severity × Occurrence × Detection<span class="where">Risk priority number — a ranking tool, not a precise measure</span></div>
+
+  <div class="callout">
+    <span class="label">Quality is a system</span>
+    <p>Inspection at the end finds defects; it does not prevent them. Prevention means controlling the process, the supplier and the design — the reason quality management (ISO 9001) is about systems, not final checks.</p>
+  </div>
+  <nav class="pager"><a class="prev" href="15-control-systems.html"><span class="dir">← Previous</span><span class="ttl">15 · Control Systems</span></a><a class="next" href="17-safety-ethics-and-standards.html"><span class="dir">Next →</span><span class="ttl">17 · Safety, Ethics & Standards</span></a></nav>
+</main>
+</div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
