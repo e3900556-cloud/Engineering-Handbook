@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>07 · Mechanics of Materials — The Engineering Handbook</title>
+<meta name="description" content="The Engineering Handbook — disciplines, foundations, methods and standards.">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="">
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="../index.html">The Engineering <span>Handbook</span></a>
+    <nav>
+      <a href="../index.html">Contents</a>
+      <a href="../chapters/01-what-engineering-is.html">Start reading</a>
+      <a href="../engineering-handbook.pdf">PDF</a>
+    </nav>
+    <button class="menu-btn" type="button">Contents</button>
+  </div>
+</header>
+<div class="shell">
+<aside class="sidebar">
+<div class="part">Part I · The Discipline</div>
+<a class="ch" href="01-what-engineering-is.html"><span class="n">01</span><span>What Engineering Is</span></a>
+<a class="ch" href="02-the-branches-of-engineering.html"><span class="n">02</span><span>The Branches of Engineering</span></a>
+<a class="ch" href="03-how-engineers-work.html"><span class="n">03</span><span>How Engineers Work</span></a>
+<div class="part">Part II · Foundations</div>
+<a class="ch" href="04-mathematics.html"><span class="n">04</span><span>Mathematics</span></a>
+<a class="ch" href="05-physics.html"><span class="n">05</span><span>Physics</span></a>
+<a class="ch" href="06-materials-science.html"><span class="n">06</span><span>Materials Science</span></a>
+<a class="ch active" href="07-mechanics-of-materials.html"><span class="n">07</span><span>Mechanics of Materials</span></a>
+<a class="ch" href="08-thermodynamics-and-energy.html"><span class="n">08</span><span>Thermodynamics & Energy</span></a>
+<a class="ch" href="09-fluid-mechanics.html"><span class="n">09</span><span>Fluid Mechanics</span></a>
+<a class="ch" href="10-electrical-and-electronic-engineering.html"><span class="n">10</span><span>Electrical & Electronic Engineering</span></a>
+<div class="part">Part III · Practice</div>
+<a class="ch" href="11-civil-and-structural-engineering.html"><span class="n">11</span><span>Civil & Structural Engineering</span></a>
+<a class="ch" href="12-manufacturing-and-industrial-engineering.html"><span class="n">12</span><span>Manufacturing & Industrial Engineering</span></a>
+<a class="ch" href="13-chemical-and-process-engineering.html"><span class="n">13</span><span>Chemical & Process Engineering</span></a>
+<a class="ch" href="14-software-and-systems-engineering.html"><span class="n">14</span><span>Software & Systems Engineering</span></a>
+<a class="ch" href="15-control-systems.html"><span class="n">15</span><span>Control Systems</span></a>
+<a class="ch" href="16-measurement-testing-and-quality.html"><span class="n">16</span><span>Measurement, Testing & Quality</span></a>
+<a class="ch" href="17-safety-ethics-and-standards.html"><span class="n">17</span><span>Safety, Ethics & Standards</span></a>
+<a class="ch" href="18-sustainability-and-design-for-environment.html"><span class="n">18</span><span>Sustainability & Design for Environment</span></a>
+<a class="ch" href="19-engineering-economics-and-projects.html"><span class="n">19</span><span>Engineering Economics & Projects</span></a>
+<a class="ch" href="20-careers-skills-and-licensure.html"><span class="n">20</span><span>Careers, Skills & Licensure</span></a>
+<div class="part">Reference</div>
+<a class="ch" href="21-units-constants-and-glossary.html"><span class="n">21</span><span>Units, Constants & Glossary</span></a>
+</aside>
+<main>
+  <div class="chapter-head">
+    <div class="kicker">Part II · Foundations</div>
+    <h1>Mechanics of Materials</h1>
+    <div class="num">Chapter 07</div>
+  </div>
+  <p class="lead">This is the bridge between physics and structural design: how a body deforms and carries load. Stress is force per unit area; strain is deformation per unit length; and for most materials in the elastic range, the two are proportional.</p>
+
+  <h4>Stress and strain</h4>
+  <div class="formula">σ = F / A &nbsp;&nbsp;·&nbsp;&nbsp; ε = ΔL / L &nbsp;&nbsp;·&nbsp;&nbsp; σ = E ε<span class="where">Normal stress, normal strain, and Hooke's law — the elastic relationship</span></div>
+  <p>Shear stress acts parallel to a surface; shear strain is the corresponding angular distortion. A material's response is described by its stress–strain curve: linear and reversible up to the yield point, then permanent deformation, then fracture.</p>
+
+  <h4>Bending of beams</h4>
+  <p>A beam under transverse load bends. The classic result relates the bending moment to curvature through the second moment of area — the geometric property that makes a tall, thin section far stiffer than a short, wide one.</p>
+  <div class="formula">M / I = σ / y = E / R<span class="where">Flexure formula: moment M, second moment of area I, distance from neutral axis y, radius of curvature R</span></div>
+  <p>Deflection of a simply supported beam under a central point load is a standard result worth remembering:</p>
+  <div class="formula">δ = F L³ / (48 E I)<span class="where">Maximum deflection at mid-span; L is span, E is modulus, I is second moment of area</span></div>
+
+  <h4>Columns and buckling</h4>
+  <p>A slender column under compression fails not by crushing but by buckling sideways. The critical load depends on length, stiffness and end conditions — and falls with the square of length, which is why long slender members are dangerous.</p>
+  <div class="formula">P<sub>cr</sub> = π² E I / (K L)²<span class="where">Euler buckling load; K depends on end conditions (1.0 pinned–pinned, 0.5 fixed–fixed)</span></div>
+
+  <h4>Stress concentration and fatigue</h4>
+  <p>Holes, notches and sharp corners concentrate stress. A small hole can multiply local stress several-fold, and under cyclic loading that is where cracks start. Fatigue life is estimated from stress amplitude and the material's S–N curve; the safe design stress falls as the number of cycles rises.</p>
+
+  <div class="grid-3" style="margin-top:4mm">
+    <div class="stat"><div class="n">σ</div><div class="l">Stress — force per area, the internal intensity of load</div></div>
+    <div class="stat"><div class="n">ε</div><div class="l">Strain — fractional deformation, dimensionless</div></div>
+    <div class="stat"><div class="n">E</div><div class="l">Modulus — the material's stiffness, its resistance to elastic strain</div></div>
+  </div>
+
+  <div class="callout">
+    <span class="label">Design habit</span>
+    <p>Check three things for every structural member: strength (will it yield or break?), stiffness (will it deflect too far?), and stability (will it buckle?). A member can pass the first and fail the other two.</p>
+  </div>
+  <nav class="pager"><a class="prev" href="06-materials-science.html"><span class="dir">← Previous</span><span class="ttl">06 · Materials Science</span></a><a class="next" href="08-thermodynamics-and-energy.html"><span class="dir">Next →</span><span class="ttl">08 · Thermodynamics & Energy</span></a></nav>
+</main>
+</div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
